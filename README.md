@@ -1,14 +1,10 @@
-# 👋 Hi — I'm Saisruthi (సాయిశృతిం)
+# 👋 Hi — I'm Saisruthi 
 
 Namaste! I'm a Computer Science student and a practical problem solver learning full-stack development and machine learning by building projects and practicing algorithms.
 
 ---
 
-## 🎯 One-line
 
-Aspiring Software Developer | Strong in DSA & Competitive Programming | Building practical ML and systems projects
-
----
 
 ## 🧾 About Me
 
@@ -70,20 +66,12 @@ Aspiring Software Developer | Strong in DSA & Competitive Programming | Building
 ## 📫 Contact
 
 - GitHub: https://github.com/Saisruthi0220
-- Email: [ADD_YOUR_EMAIL]
-- LinkedIn: [ADD_YOUR_LINKEDIN]
-- LeetCode: [ADD_YOUR_LEETCODE]
+- Email: Available on request
+- LinkedIn: https://www.linkedin.com/in/tedla-lakshmi-durga-sai-sruthi-a873a4340/
+- LeetCode: https://leetcode.com/u/Sruthi_2007/
 
 ---
 
-## ✍️ Tips / How I structure repos
-
-- README with quick TL;DR, how-to-run, and expected results
-- Modular code: train.py / evaluate.py / predict.py or src/ package
-- requirements.txt or environment.yml, and optional Dockerfile
-- Short demo GIF or hosted demo link (Streamlit / GitHub Pages)
-
----
 
 ## Fun fact
 
